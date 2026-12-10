@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f4f1eb" />
+  <title>R22 — Interactive Room</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="scene"></div>
+  <div class="grain"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="R22 home"><span class="brand-mark">R</span><span>R22 <i>STUDIO</i></span></a>
+    <div class="top-note"><span class="live-dot"></span> INTERACTIVE PORTFOLIO</div>
+    <button class="sound-toggle" id="resetView">RESET VIEW <span>↗</span></button>
+  </header>
+
+  <main class="overlay">
+    <section class="intro">
+      <p class="eyebrow">WELCOME TO MY SPACE</p>
+      <h1>A room full of<br><em>possibilities.</em></h1>
+      <p class="intro-copy">Explore my creative space. Click the objects around the room to discover what I do.</p>
+      <div class="hint"><span class="mouse-icon">⌖</span> CLICK AN OBJECT TO EXPLORE</div>
+    </section>
+
+    <div class="object-label" id="objectLabel">LAPTOP <span>↗</span></div>
+    <div class="bottom-left"><span>DESIGNED & BUILT BY ARIES</span><span>© 2026</span></div>
+    <div class="bottom-right">DRAG TO ROTATE <span>·</span> SCROLL TO ZOOM</div>
+  </main>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <p class="modal-kicker" id="modalKicker">01 / SELECTED WORK</p>
+      <h2 id="modalTitle">My projects</h2>
+      <div id="modalContent"></div>
+    </section>
+  </div>
+  <div class="toast" id="toast">Drag to explore the room</div>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
